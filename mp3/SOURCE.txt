@@ -1,0 +1,21 @@
+turnPage.mp3 — page-turn sound for the flipbook
+
+The flipbook (js/flipbook.min.js, assets.flipMp3) requests this file as
+mp3/turnPage.mp3, which the site serves at /mp3/turnPage.mp3.
+
+Source
+  Title: Page Turn (1)
+  Author: OwlStorm (Ashe Kirk / Owlish Media)
+  URL: https://freesound.org/people/OwlStorm/sounds/151220/
+
+License
+  CC0 1.0 Universal (public domain dedication)
+  https://creativecommons.org/publicdomain/zero/1.0/
+  Freesound lists the sound as "Creative Commons 0": copy, modify, distribute,
+  and perform it, including commercially, without asking permission. The author
+  states that all of their sounds are CC0. Attribution is not required.
+
+This file is a short mono MP3 of that recording, re-encoded from Freesound's
+public high-quality preview (the original WAV download requires a Freesound
+login). Loudness is the preview's own, about -22 dB peak, so the turn stays
+quiet. Duration is about 0.6 seconds.
