@@ -16,7 +16,10 @@ const THUMB_LONG_EDGE = 300;
 const PAGE_QUALITY = 82;
 const THUMB_QUALITY = 75;
 
-const STATIC = ["index.html", "site.webmanifest", "Halimun.woff", "css", "js", "images", "pdf"];
+// mp3/turnPage.mp3 is the page-turn sound. flipbook.min.js requests it as
+// assets.flipMp3 ("mp3/turnPage.mp3"), which the site root serves at
+// /mp3/turnPage.mp3. Source and CC0 license: mp3/SOURCE.txt.
+const STATIC = ["index.html", "site.webmanifest", "Halimun.woff", "css", "js", "images", "pdf", "mp3"];
 
 class CanvasFactory {
   create(w, h) {
