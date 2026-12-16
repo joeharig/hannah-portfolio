@@ -95,8 +95,6 @@
 .flipbook-zoomLayer-inside {
     display: block;
     position: relative;
-    background-image: url("../grid.jpg");
-    background-size: contain;
     text-align: center;
 }
 
